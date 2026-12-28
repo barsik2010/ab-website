@@ -1,0 +1,17 @@
+{
+  "hosting": {
+    "public": ".",
+    "cleanUrls": true,
+    "ignore": [
+      "firebase.json",
+      "firebase-debug.log",
+      "**/.*",
+      ".git/**",
+      ".github/**",
+      ".firebase/**",
+      "**/node_modules/**",
+      "README.md",
+      "CNAME"
+    ]
+  }
+}
